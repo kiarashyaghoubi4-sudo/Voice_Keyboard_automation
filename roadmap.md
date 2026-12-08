@@ -16,10 +16,10 @@ wake word detection -> command listening -> STT -> AI command parser -> executio
 
 **steps to take:**
 
-* [ ] configure structure
-* [ ] init github repo
-* [ ] set priority
-* [ ] set tasks for teammates
+* [x] configure structure
+* [x] init github repo
+* [x] set priority
+* [x] set tasks for teammates
 * [ ] do tasks
 * [ ] sync tasks
 * [ ] finalize project
@@ -31,9 +31,7 @@ wake word detection -> command listening -> STT -> AI command parser -> executio
 - git repo management -> kiarash
 - pyautogui programming -> radvin
 - vosk programming -> kiarash
-- AI API configuring 
-- syncing project -> kiarash
+- AI API configuring -> tokol
 - wake word -> kiarash
-- testing -> tokol
 - design logo -> tokol
-- gui ->
+- gui -> kiarash
