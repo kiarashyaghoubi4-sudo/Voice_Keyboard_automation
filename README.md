@@ -1,3 +1,7 @@
+[فارسی](README.fa.md)
+
+# Voice Keyboard Automation Assistant
+
 this project is a keyboard Automator assistant that can do a lot of keyboards commands.
 it can press button to trigger different commands in apps or ask to type something in an entry.
 it can also trigger different hotkeys on system or apps.
